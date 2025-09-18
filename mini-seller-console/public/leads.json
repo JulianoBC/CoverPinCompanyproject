@@ -1,0 +1,1352 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "company": "Acme Inc",
+    "email": "john@example.com",
+    "source": "Website",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "company": "Globex Corp",
+    "email": "jane.smith@globex.com",
+    "source": "LinkedIn",
+    "score": 92,
+    "status": "Contacted"
+  },
+  {
+    "id": 3,
+    "name": "Bob Johnson",
+    "company": "Stark Industries",
+    "email": "bob.johnson@stark.com",
+    "source": "Referral",
+    "score": 78,
+    "status": "New"
+  },
+  {
+    "id": 4,
+    "name": "Alice Wilson",
+    "company": "Tech Solutions Ltd",
+    "email": "alice.wilson@techsolutions.com",
+    "source": "Trade Show",
+    "score": 88,
+    "status": "Qualified"
+  },
+  {
+    "id": 5,
+    "name": "Charlie Brown",
+    "company": "Innovate Corp",
+    "email": "charlie.brown@innovate.com",
+    "source": "Cold Call",
+    "score": 65,
+    "status": "New"
+  },
+  {
+    "id": 6,
+    "name": "Diana Prince",
+    "company": "Wonder Enterprises",
+    "email": "diana.prince@wonder.com",
+    "source": "Website",
+    "score": 95,
+    "status": "Contacted"
+  },
+  {
+    "id": 7,
+    "name": "Edward Norton",
+    "company": "Norton Systems",
+    "email": "edward.norton@norton.com",
+    "source": "Referral",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": 8,
+    "name": "Fiona Green",
+    "company": "Green Energy Co",
+    "email": "fiona.green@greenenergy.com",
+    "source": "LinkedIn",
+    "score": 76,
+    "status": "New"
+  },
+  {
+    "id": 9,
+    "name": "George Lucas",
+    "company": "Star Wars Industries",
+    "email": "george.lucas@starwars.com",
+    "source": "Trade Show",
+    "score": 89,
+    "status": "Contacted"
+  },
+  {
+    "id": 10,
+    "name": "Helen Troy",
+    "company": "Troy Consulting",
+    "email": "helen.troy@troy.com",
+    "source": "Website",
+    "score": 91,
+    "status": "Qualified"
+  },
+  {
+    "id": 11,
+    "name": "Ian Malcolm",
+    "company": "Chaos Theory Inc",
+    "email": "ian.malcolm@chaos.com",
+    "source": "Cold Call",
+    "score": 73,
+    "status": "New"
+  },
+  {
+    "id": 12,
+    "name": "Julia Roberts",
+    "company": "Pretty Woman LLC",
+    "email": "julia.roberts@prettywoman.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 13,
+    "name": "Michael Chen",
+    "company": "DataTech Solutions",
+    "email": "michael.chen@datatech.com",
+    "source": "Website",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": 14,
+    "name": "Sarah Johnson",
+    "company": "Cloud Systems Inc",
+    "email": "sarah.johnson@cloudsys.com",
+    "source": "LinkedIn",
+    "score": 91,
+    "status": "Contacted"
+  },
+  {
+    "id": 15,
+    "name": "David Rodriguez",
+    "company": "Innovative Software",
+    "email": "david.rodriguez@innovative.com",
+    "source": "Trade Show",
+    "score": 79,
+    "status": "Qualified"
+  },
+  {
+    "id": 16,
+    "name": "Emily Davis",
+    "company": "GreenTech Corp",
+    "email": "emily.davis@greentech.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "New"
+  },
+  {
+    "id": 17,
+    "name": "Robert Kim",
+    "company": "AI Solutions Ltd",
+    "email": "robert.kim@aisolutions.com",
+    "source": "Cold Call",
+    "score": 72,
+    "status": "Contacted"
+  },
+  {
+    "id": 18,
+    "name": "Lisa Anderson",
+    "company": "Digital Marketing Pro",
+    "email": "lisa.anderson@digitalpro.com",
+    "source": "Website",
+    "score": 88,
+    "status": "Qualified"
+  },
+  {
+    "id": 19,
+    "name": "James Wilson",
+    "company": "Enterprise Solutions",
+    "email": "james.wilson@enterprise.com",
+    "source": "LinkedIn",
+    "score": 83,
+    "status": "New"
+  },
+  {
+    "id": 20,
+    "name": "Maria Garcia",
+    "company": "Tech Innovations",
+    "email": "maria.garcia@techinnovations.com",
+    "source": "Trade Show",
+    "score": 90,
+    "status": "Contacted"
+  },
+  {
+    "id": 21,
+    "name": "Thomas Brown",
+    "company": "Business Analytics Inc",
+    "email": "thomas.brown@analytics.com",
+    "source": "Referral",
+    "score": 77,
+    "status": "Qualified"
+  },
+  {
+    "id": 22,
+    "name": "Jennifer Lee",
+    "company": "Creative Solutions",
+    "email": "jennifer.lee@creativesolutions.com",
+    "source": "Website",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": 23,
+    "name": "Christopher Taylor",
+    "company": "Global Tech Corp",
+    "email": "christopher.taylor@globaltech.com",
+    "source": "Cold Call",
+    "score": 69,
+    "status": "Contacted"
+  },
+  {
+    "id": 24,
+    "name": "Amanda White",
+    "company": "Smart Systems Ltd",
+    "email": "amanda.white@smartsystems.com",
+    "source": "LinkedIn",
+    "score": 92,
+    "status": "Qualified"
+  },
+  {
+    "id": 25,
+    "name": "Daniel Martinez",
+    "company": "Future Technologies",
+    "email": "daniel.martinez@futuretech.com",
+    "source": "Trade Show",
+    "score": 81,
+    "status": "New"
+  },
+  {
+    "id": 26,
+    "name": "Michelle Thompson",
+    "company": "Digital Solutions Inc",
+    "email": "michelle.thompson@digitalsolutions.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 27,
+    "name": "Kevin Clark",
+    "company": "Advanced Analytics",
+    "email": "kevin.clark@advancedanalytics.com",
+    "source": "Website",
+    "score": 74,
+    "status": "Qualified"
+  },
+  {
+    "id": 28,
+    "name": "Rachel Lewis",
+    "company": "Innovation Labs",
+    "email": "rachel.lewis@innovationlabs.com",
+    "source": "LinkedIn",
+    "score": 89,
+    "status": "New"
+  },
+  {
+    "id": 29,
+    "name": "Steven Walker",
+    "company": "Tech Pioneers",
+    "email": "steven.walker@techpioneers.com",
+    "source": "Cold Call",
+    "score": 76,
+    "status": "Contacted"
+  },
+  {
+    "id": 30,
+    "name": "Nicole Hall",
+    "company": "Business Intelligence Corp",
+    "email": "nicole.hall@bicorp.com",
+    "source": "Trade Show",
+    "score": 93,
+    "status": "Qualified"
+  },
+  {
+    "id": 31,
+    "name": "Brian Young",
+    "company": "Cloud Computing Inc",
+    "email": "brian.young@cloudcomputing.com",
+    "source": "Website",
+    "score": 80,
+    "status": "New"
+  },
+  {
+    "id": 32,
+    "name": "Jessica King",
+    "company": "Data Science Solutions",
+    "email": "jessica.king@datascience.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "Contacted"
+  },
+  {
+    "id": 33,
+    "name": "Mark Wright",
+    "company": "Software Engineering Ltd",
+    "email": "mark.wright@softwareeng.com",
+    "source": "LinkedIn",
+    "score": 71,
+    "status": "Qualified"
+  },
+  {
+    "id": 34,
+    "name": "Ashley Lopez",
+    "company": "Mobile App Developers",
+    "email": "ashley.lopez@mobileapps.com",
+    "source": "Trade Show",
+    "score": 88,
+    "status": "New"
+  },
+  {
+    "id": 35,
+    "name": "Jason Hill",
+    "company": "Cybersecurity Experts",
+    "email": "jason.hill@cybersecurity.com",
+    "source": "Cold Call",
+    "score": 84,
+    "status": "Contacted"
+  },
+  {
+    "id": 36,
+    "name": "Stephanie Green",
+    "company": "E-commerce Solutions",
+    "email": "stephanie.green@ecommerce.com",
+    "source": "Website",
+    "score": 79,
+    "status": "Qualified"
+  },
+  {
+    "id": 37,
+    "name": "Andrew Adams",
+    "company": "Artificial Intelligence Inc",
+    "email": "andrew.adams@aiinc.com",
+    "source": "LinkedIn",
+    "score": 91,
+    "status": "New"
+  },
+  {
+    "id": 38,
+    "name": "Melissa Baker",
+    "company": "Machine Learning Solutions",
+    "email": "melissa.baker@mlsolutions.com",
+    "source": "Referral",
+    "score": 75,
+    "status": "Contacted"
+  },
+  {
+    "id": 39,
+    "name": "Ryan Nelson",
+    "company": "Big Data Analytics",
+    "email": "ryan.nelson@bigdata.com",
+    "source": "Trade Show",
+    "score": 87,
+    "status": "Qualified"
+  },
+  {
+    "id": 40,
+    "name": "Lauren Carter",
+    "company": "Blockchain Technologies",
+    "email": "lauren.carter@blockchain.com",
+    "source": "Website",
+    "score": 82,
+    "status": "New"
+  },
+  {
+    "id": 41,
+    "name": "Justin Mitchell",
+    "company": "IoT Solutions Ltd",
+    "email": "justin.mitchell@iotsolutions.com",
+    "source": "Cold Call",
+    "score": 78,
+    "status": "Contacted"
+  },
+  {
+    "id": 42,
+    "name": "Hannah Perez",
+    "company": "Augmented Reality Corp",
+    "email": "hannah.perez@ar corp.com",
+    "source": "LinkedIn",
+    "score": 89,
+    "status": "Qualified"
+  },
+  {
+    "id": 43,
+    "name": "Brandon Roberts",
+    "company": "Virtual Reality Inc",
+    "email": "brandon.roberts@vrinc.com",
+    "source": "Trade Show",
+    "score": 73,
+    "status": "New"
+  },
+  {
+    "id": 44,
+    "name": "Samantha Turner",
+    "company": "Gaming Technologies",
+    "email": "samantha.turner@gamingtech.com",
+    "source": "Referral",
+    "score": 85,
+    "status": "Contacted"
+  },
+  {
+    "id": 45,
+    "name": "Tyler Phillips",
+    "company": "Social Media Solutions",
+    "email": "tyler.phillips@socialmedia.com",
+    "source": "Website",
+    "score": 80,
+    "status": "Qualified"
+  },
+  {
+    "id": 46,
+    "name": "Madison Campbell",
+    "company": "Content Management Systems",
+    "email": "madison.campbell@cms.com",
+    "source": "LinkedIn",
+    "score": 76,
+    "status": "New"
+  },
+  {
+    "id": 47,
+    "name": "Alexander Parker",
+    "company": "DevOps Solutions",
+    "email": "alexander.parker@devops.com",
+    "source": "Cold Call",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 48,
+    "name": "Olivia Evans",
+    "company": "Quality Assurance Ltd",
+    "email": "olivia.evans@qaltd.com",
+    "source": "Trade Show",
+    "score": 81,
+    "status": "Qualified"
+  },
+  {
+    "id": 49,
+    "name": "Ethan Edwards",
+    "company": "Project Management Inc",
+    "email": "ethan.edwards@pmi.com",
+    "source": "Website",
+    "score": 74,
+    "status": "New"
+  },
+  {
+    "id": 50,
+    "name": "Isabella Collins",
+    "company": "Agile Development Corp",
+    "email": "isabella.collins@agiledev.com",
+    "source": "Referral",
+    "score": 90,
+    "status": "Contacted"
+  },
+  {
+    "id": 51,
+    "name": "Nathan Stewart",
+    "company": "Scrum Masters Ltd",
+    "email": "nathan.stewart@scrummasters.com",
+    "source": "LinkedIn",
+    "score": 77,
+    "status": "Qualified"
+  },
+  {
+    "id": 52,
+    "name": "Sophia Sanchez",
+    "company": "UX/UI Design Studio",
+    "email": "sophia.sanchez@uxui.com",
+    "source": "Trade Show",
+    "score": 86,
+    "status": "New"
+  },
+  {
+    "id": 53,
+    "name": "Logan Morris",
+    "company": "Graphic Design Inc",
+    "email": "logan.morris@graphicdesign.com",
+    "source": "Cold Call",
+    "score": 79,
+    "status": "Contacted"
+  },
+  {
+    "id": 54,
+    "name": "Ava Rogers",
+    "company": "Brand Strategy Corp",
+    "email": "ava.rogers@brandstrategy.com",
+    "source": "Website",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": 55,
+    "name": "Lucas Reed",
+    "company": "Marketing Analytics",
+    "email": "lucas.reed@marketinganalytics.com",
+    "source": "LinkedIn",
+    "score": 72,
+    "status": "New"
+  },
+  {
+    "id": 56,
+    "name": "Mia Cook",
+    "company": "SEO Specialists",
+    "email": "mia.cook@seospecialists.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 57,
+    "name": "Jackson Morgan",
+    "company": "PPC Advertising",
+    "email": "jackson.morgan@ppc.com",
+    "source": "Trade Show",
+    "score": 80,
+    "status": "Qualified"
+  },
+  {
+    "id": 58,
+    "name": "Charlotte Bell",
+    "company": "Email Marketing Pro",
+    "email": "charlotte.bell@emailpro.com",
+    "source": "Website",
+    "score": 75,
+    "status": "New"
+  },
+  {
+    "id": 59,
+    "name": "Aiden Murphy",
+    "company": "Social Media Marketing",
+    "email": "aiden.murphy@socialmarketing.com",
+    "source": "Cold Call",
+    "score": 89,
+    "status": "Contacted"
+  },
+  {
+    "id": 60,
+    "name": "Harper Bailey",
+    "company": "Content Marketing Inc",
+    "email": "harper.bailey@contentmarketing.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": 61,
+    "name": "Elijah Rivera",
+    "company": "Video Production Co",
+    "email": "elijah.rivera@videoproduction.com",
+    "source": "Trade Show",
+    "score": 78,
+    "status": "New"
+  },
+  {
+    "id": 62,
+    "name": "Amelia Cooper",
+    "company": "Photography Services",
+    "email": "amelia.cooper@photography.com",
+    "source": "Referral",
+    "score": 85,
+    "status": "Contacted"
+  },
+  {
+    "id": 63,
+    "name": "Jack Richardson",
+    "company": "Event Planning Inc",
+    "email": "jack.richardson@eventplanning.com",
+    "source": "Website",
+    "score": 81,
+    "status": "Qualified"
+  },
+  {
+    "id": 64,
+    "name": "Abigail Cox",
+    "company": "Public Relations Ltd",
+    "email": "abigail.cox@prltd.com",
+    "source": "LinkedIn",
+    "score": 76,
+    "status": "New"
+  },
+  {
+    "id": 65,
+    "name": "Henry Howard",
+    "company": "Crisis Management",
+    "email": "henry.howard@crisismgmt.com",
+    "source": "Cold Call",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 66,
+    "name": "Ella Ward",
+    "company": "Corporate Communications",
+    "email": "ella.ward@corpcomm.com",
+    "source": "Trade Show",
+    "score": 79,
+    "status": "Qualified"
+  },
+  {
+    "id": 67,
+    "name": "Sebastian Torres",
+    "company": "Financial Services Inc",
+    "email": "sebastian.torres@financial.com",
+    "source": "Website",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": 68,
+    "name": "Grace Peterson",
+    "company": "Investment Banking",
+    "email": "grace.peterson@investment.com",
+    "source": "Referral",
+    "score": 91,
+    "status": "Contacted"
+  },
+  {
+    "id": 69,
+    "name": "Matthew Gray",
+    "company": "Wealth Management",
+    "email": "matthew.gray@wealthmgmt.com",
+    "source": "LinkedIn",
+    "score": 77,
+    "status": "Qualified"
+  },
+  {
+    "id": 70,
+    "name": "Chloe Ramirez",
+    "company": "Insurance Solutions",
+    "email": "chloe.ramirez@insurance.com",
+    "source": "Trade Show",
+    "score": 86,
+    "status": "New"
+  },
+  {
+    "id": 71,
+    "name": "Samuel James",
+    "company": "Real Estate Services",
+    "email": "samuel.james@realestate.com",
+    "source": "Cold Call",
+    "score": 80,
+    "status": "Contacted"
+  },
+  {
+    "id": 72,
+    "name": "Victoria Watson",
+    "company": "Property Management",
+    "email": "victoria.watson@propertymgmt.com",
+    "source": "Website",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": 73,
+    "name": "David Brooks",
+    "company": "Construction Services",
+    "email": "david.brooks@construction.com",
+    "source": "LinkedIn",
+    "score": 75,
+    "status": "New"
+  },
+  {
+    "id": 74,
+    "name": "Lily Kelly",
+    "company": "Architecture Firm",
+    "email": "lily.kelly@architecture.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 75,
+    "name": "Joseph Sanders",
+    "company": "Engineering Solutions",
+    "email": "joseph.sanders@engineering.com",
+    "source": "Trade Show",
+    "score": 81,
+    "status": "Qualified"
+  },
+  {
+    "id": 76,
+    "name": "Zoe Price",
+    "company": "Manufacturing Inc",
+    "email": "zoe.price@manufacturing.com",
+    "source": "Website",
+    "score": 78,
+    "status": "New"
+  },
+  {
+    "id": 77,
+    "name": "Owen Bennett",
+    "company": "Supply Chain Solutions",
+    "email": "owen.bennett@supplychain.com",
+    "source": "Cold Call",
+    "score": 85,
+    "status": "Contacted"
+  },
+  {
+    "id": 78,
+    "name": "Penelope Wood",
+    "company": "Logistics Services",
+    "email": "penelope.wood@logistics.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": 79,
+    "name": "Wyatt Barnes",
+    "company": "Transportation Corp",
+    "email": "wyatt.barnes@transportation.com",
+    "source": "Trade Show",
+    "score": 79,
+    "status": "New"
+  },
+  {
+    "id": 80,
+    "name": "Nora Henderson",
+    "company": "Shipping Solutions",
+    "email": "nora.henderson@shipping.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 81,
+    "name": "Carter Coleman",
+    "company": "Import/Export Services",
+    "email": "carter.coleman@importexport.com",
+    "source": "Website",
+    "score": 80,
+    "status": "Qualified"
+  },
+  {
+    "id": 82,
+    "name": "Ruby Jenkins",
+    "company": "Retail Solutions Inc",
+    "email": "ruby.jenkins@retail.com",
+    "source": "LinkedIn",
+    "score": 76,
+    "status": "New"
+  },
+  {
+    "id": 83,
+    "name": "Julian Perry",
+    "company": "E-commerce Platform",
+    "email": "julian.perry@ecommerceplatform.com",
+    "source": "Cold Call",
+    "score": 89,
+    "status": "Contacted"
+  },
+  {
+    "id": 84,
+    "name": "Savannah Powell",
+    "company": "Online Marketplace",
+    "email": "savannah.powell@marketplace.com",
+    "source": "Trade Show",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": 85,
+    "name": "Grayson Long",
+    "company": "Food Delivery Service",
+    "email": "grayson.long@fooddelivery.com",
+    "source": "Website",
+    "score": 77,
+    "status": "New"
+  },
+  {
+    "id": 86,
+    "name": "Violet Hughes",
+    "company": "Restaurant Technology",
+    "email": "violet.hughes@restauranttech.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "Contacted"
+  },
+  {
+    "id": 87,
+    "name": "Levi Flores",
+    "company": "Hotel Management Systems",
+    "email": "levi.flores@hotelmgmt.com",
+    "source": "LinkedIn",
+    "score": 81,
+    "status": "Qualified"
+  },
+  {
+    "id": 88,
+    "name": "Aurora Butler",
+    "company": "Travel Technology",
+    "email": "aurora.butler@traveltech.com",
+    "source": "Trade Show",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": 89,
+    "name": "Lincoln Simmons",
+    "company": "Booking Systems",
+    "email": "lincoln.simmons@bookingsys.com",
+    "source": "Cold Call",
+    "score": 79,
+    "status": "Contacted"
+  },
+  {
+    "id": 90,
+    "name": "Hannah Foster",
+    "company": "Healthcare Technology",
+    "email": "hannah.foster@healthtech.com",
+    "source": "Website",
+    "score": 88,
+    "status": "Qualified"
+  },
+  {
+    "id": 91,
+    "name": "Mateo Gonzales",
+    "company": "Medical Software Inc",
+    "email": "mateo.gonzales@medicalsoftware.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "New"
+  },
+  {
+    "id": 92,
+    "name": "Stella Bryant",
+    "company": "Pharmaceutical Solutions",
+    "email": "stella.bryant@pharma.com",
+    "source": "Referral",
+    "score": 85,
+    "status": "Contacted"
+  },
+  {
+    "id": 93,
+    "name": "Kai Alexander",
+    "company": "Biotech Research",
+    "email": "kai.alexander@biotech.com",
+    "source": "Trade Show",
+    "score": 80,
+    "status": "Qualified"
+  },
+  {
+    "id": 94,
+    "name": "Nova Russell",
+    "company": "Clinical Trials Inc",
+    "email": "nova.russell@clinicaltrials.com",
+    "source": "Website",
+    "score": 87,
+    "status": "New"
+  },
+  {
+    "id": 95,
+    "name": "Ezekiel Griffin",
+    "company": "Medical Devices Corp",
+    "email": "ezekiel.griffin@medicaldevices.com",
+    "source": "Cold Call",
+    "score": 83,
+    "status": "Contacted"
+  },
+  {
+    "id": 96,
+    "name": "Willow Diaz",
+    "company": "Telemedicine Solutions",
+    "email": "willow.diaz@telemedicine.com",
+    "source": "LinkedIn",
+    "score": 89,
+    "status": "Qualified"
+  },
+  {
+    "id": 97,
+    "name": "Luca Hayes",
+    "company": "Mental Health Tech",
+    "email": "luca.hayes@mentalhealth.com",
+    "source": "Trade Show",
+    "score": 78,
+    "status": "New"
+  },
+  {
+    "id": 98,
+    "name": "Ivy Myers",
+    "company": "Fitness Technology",
+    "email": "ivy.myers@fitnesstech.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "Contacted"
+  },
+  {
+    "id": 99,
+    "name": "Jayden Ford",
+    "company": "Sports Analytics",
+    "email": "jayden.ford@sportsanalytics.com",
+    "source": "Website",
+    "score": 81,
+    "status": "Qualified"
+  },
+  {
+    "id": 100,
+    "name": "Luna Chavez",
+    "company": "Gaming Analytics",
+    "email": "luna.chavez@gaminganalytics.com",
+    "source": "LinkedIn",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": 101,
+    "name": "Asher Gibson",
+    "company": "Entertainment Tech",
+    "email": "asher.gibson@entertainment.com",
+    "source": "Cold Call",
+    "score": 79,
+    "status": "Contacted"
+  },
+  {
+    "id": 102,
+    "name": "Mila Ellis",
+    "company": "Streaming Services",
+    "email": "mila.ellis@streaming.com",
+    "source": "Trade Show",
+    "score": 87,
+    "status": "Qualified"
+  },
+  {
+    "id": 103,
+    "name": "Ryder Stevens",
+    "company": "Music Technology",
+    "email": "ryder.stevens@musictech.com",
+    "source": "Website",
+    "score": 82,
+    "status": "New"
+  },
+  {
+    "id": 104,
+    "name": "Sadie Bishop",
+    "company": "Film Production Co",
+    "email": "sadie.bishop@filmproduction.com",
+    "source": "Referral",
+    "score": 85,
+    "status": "Contacted"
+  },
+  {
+    "id": 105,
+    "name": "Kai Sullivan",
+    "company": "Animation Studio",
+    "email": "kai.sullivan@animation.com",
+    "source": "LinkedIn",
+    "score": 80,
+    "status": "Qualified"
+  },
+  {
+    "id": 106,
+    "name": "Everly Montgomery",
+    "company": "Visual Effects Inc",
+    "email": "everly.montgomery@vfx.com",
+    "source": "Trade Show",
+    "score": 88,
+    "status": "New"
+  },
+  {
+    "id": 107,
+    "name": "Jaxson Hicks",
+    "company": "Post Production Ltd",
+    "email": "jaxson.hicks@postproduction.com",
+    "source": "Cold Call",
+    "score": 83,
+    "status": "Contacted"
+  },
+  {
+    "id": 108,
+    "name": "Madelyn Wallace",
+    "company": "Broadcasting Technology",
+    "email": "madelyn.wallace@broadcasting.com",
+    "source": "Website",
+    "score": 86,
+    "status": "Qualified"
+  },
+  {
+    "id": 109,
+    "name": "Axel Armstrong",
+    "company": "Media Solutions Inc",
+    "email": "axel.armstrong@media.com",
+    "source": "LinkedIn",
+    "score": 81,
+    "status": "New"
+  },
+  {
+    "id": 110,
+    "name": "Emery Carpenter",
+    "company": "Advertising Technology",
+    "email": "emery.carpenter@adtech.com",
+    "source": "Referral",
+    "score": 89,
+    "status": "Contacted"
+  },
+  {
+    "id": 111,
+    "name": "Rowan Lawson",
+    "company": "Marketing Technology",
+    "email": "rowan.lawson@martech.com",
+    "source": "Trade Show",
+    "score": 84,
+    "status": "Qualified"
+  },
+  {
+    "id": 112,
+    "name": "Nova Jensen",
+    "company": "Customer Experience",
+    "email": "nova.jensen@cx.com",
+    "source": "Website",
+    "score": 79,
+    "status": "New"
+  },
+  {
+    "id": 113,
+    "name": "Atlas Ortega",
+    "company": "User Research Inc",
+    "email": "atlas.ortega@userresearch.com",
+    "source": "Cold Call",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 114,
+    "name": "Sage Vega",
+    "company": "Product Design Studio",
+    "email": "sage.vega@productdesign.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": 115,
+    "name": "Jett Fisher",
+    "company": "Industrial Design Co",
+    "email": "jett.fisher@industrialdesign.com",
+    "source": "Trade Show",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": 116,
+    "name": "Winter Reynolds",
+    "company": "Sustainable Design",
+    "email": "winter.reynolds@sustainable.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 117,
+    "name": "River Stone",
+    "company": "Green Architecture",
+    "email": "river.stone@greenarchitecture.com",
+    "source": "Website",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": 118,
+    "name": "Sage Harper",
+    "company": "Urban Planning Tech",
+    "email": "sage.harper@urbanplanning.com",
+    "source": "LinkedIn",
+    "score": 80,
+    "status": "New"
+  },
+  {
+    "id": 119,
+    "name": "Phoenix Dunn",
+    "company": "Smart City Solutions",
+    "email": "phoenix.dunn@smartcity.com",
+    "source": "Cold Call",
+    "score": 86,
+    "status": "Contacted"
+  },
+  {
+    "id": 120,
+    "name": "Willow Pierce",
+    "company": "Environmental Tech",
+    "email": "willow.pierce@environmental.com",
+    "source": "Trade Show",
+    "score": 81,
+    "status": "Qualified"
+  },
+  {
+    "id": 121,
+    "name": "Atlas Sutton",
+    "company": "Renewable Energy Corp",
+    "email": "atlas.sutton@renewable.com",
+    "source": "Website",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": 122,
+    "name": "Nova Barrett",
+    "company": "Solar Solutions Inc",
+    "email": "nova.barrett@solarsolutions.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 123,
+    "name": "Rowan Keller",
+    "company": "Wind Energy Tech",
+    "email": "rowan.keller@windenergy.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": 124,
+    "name": "Winter Bates",
+    "company": "Battery Technology",
+    "email": "winter.bates@battery.com",
+    "source": "Trade Show",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": 125,
+    "name": "River Jensen",
+    "company": "Electric Vehicle Inc",
+    "email": "river.jensen@evinc.com",
+    "source": "Cold Call",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 126,
+    "name": "Sage McDonald",
+    "company": "Charging Infrastructure",
+    "email": "sage.mcdonald@charging.com",
+    "source": "Website",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": 127,
+    "name": "Phoenix Burke",
+    "company": "Grid Technology Ltd",
+    "email": "phoenix.burke@gridtech.com",
+    "source": "LinkedIn",
+    "score": 80,
+    "status": "New"
+  },
+  {
+    "id": 128,
+    "name": "Willow Holmes",
+    "company": "Energy Storage Solutions",
+    "email": "willow.holmes@energystorage.com",
+    "source": "Referral",
+    "score": 86,
+    "status": "Contacted"
+  },
+  {
+    "id": 129,
+    "name": "Atlas Fowler",
+    "company": "Smart Grid Systems",
+    "email": "atlas.fowler@smartgrid.com",
+    "source": "Trade Show",
+    "score": 81,
+    "status": "Qualified"
+  },
+  {
+    "id": 130,
+    "name": "Nova Brewer",
+    "company": "Utility Technology",
+    "email": "nova.brewer@utilitytech.com",
+    "source": "Website",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": 131,
+    "name": "Rowan Boyd",
+    "company": "Water Technology Corp",
+    "email": "rowan.boyd@watertech.com",
+    "source": "Cold Call",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 132,
+    "name": "Winter Silva",
+    "company": "Waste Management Tech",
+    "email": "winter.silva@wastemgmt.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": 133,
+    "name": "River Patterson",
+    "company": "Recycling Solutions",
+    "email": "river.patterson@recycling.com",
+    "source": "Trade Show",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": 134,
+    "name": "Sage Weaver",
+    "company": "Circular Economy Inc",
+    "email": "sage.weaver@circulareconomy.com",
+    "source": "Referral",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 135,
+    "name": "Phoenix Daniels",
+    "company": "Sustainability Tech",
+    "email": "phoenix.daniels@sustainability.com",
+    "source": "Website",
+    "score": 83,
+    "status": "Qualified"
+  },
+  {
+    "id": 136,
+    "name": "Willow Wade",
+    "company": "Carbon Neutral Solutions",
+    "email": "willow.wade@carbonneutral.com",
+    "source": "LinkedIn",
+    "score": 80,
+    "status": "New"
+  },
+  {
+    "id": 137,
+    "name": "Atlas Estrada",
+    "company": "Climate Tech Corp",
+    "email": "atlas.estrada@climatetech.com",
+    "source": "Cold Call",
+    "score": 86,
+    "status": "Contacted"
+  },
+  {
+    "id": 138,
+    "name": "Nova Banks",
+    "company": "Environmental Monitoring",
+    "email": "nova.banks@environmental.com",
+    "source": "Trade Show",
+    "score": 81,
+    "status": "Qualified"
+  },
+  {
+    "id": 139,
+    "name": "Rowan Riley",
+    "company": "Agriculture Technology",
+    "email": "rowan.riley@agritech.com",
+    "source": "Website",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": 140,
+    "name": "Winter Aguilar",
+    "company": "Precision Farming",
+    "email": "winter.aguilar@precisionfarming.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 141,
+    "name": "River Bowen",
+    "company": "Crop Monitoring Inc",
+    "email": "river.bowen@cropmonitoring.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": 142,
+    "name": "Sage Schroeder",
+    "company": "Farm Management Software",
+    "email": "sage.schroeder@farmmgmt.com",
+    "source": "Trade Show",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": 143,
+    "name": "Phoenix Hampton",
+    "company": "Livestock Technology",
+    "email": "phoenix.hampton@livestock.com",
+    "source": "Cold Call",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 144,
+    "name": "Willow Ortega",
+    "company": "Livestock Technology",
+    "email": "willow.ortega@livestock.com",
+    "source": "Trade Show",
+    "score": 89,
+    "status": "Qualified"
+  },
+  {
+    "id": 145,
+    "name": "Atlas Medina",
+    "company": "Dairy Farming Solutions",
+    "email": "atlas.medina@dairyfarming.com",
+    "source": "Website",
+    "score": 84,
+    "status": "New"
+  },
+  {
+    "id": 146,
+    "name": "Nova Castillo",
+    "company": "Poultry Management",
+    "email": "nova.castillo@poultry.com",
+    "source": "Referral",
+    "score": 87,
+    "status": "Contacted"
+  },
+  {
+    "id": 147,
+    "name": "Rowan Santana",
+    "company": "Beef Cattle Tech",
+    "email": "rowan.santana@beefcattle.com",
+    "source": "LinkedIn",
+    "score": 82,
+    "status": "Qualified"
+  },
+  {
+    "id": 148,
+    "name": "Winter Figueroa",
+    "company": "Swine Production",
+    "email": "winter.figueroa@swine.com",
+    "source": "Cold Call",
+    "score": 85,
+    "status": "New"
+  },
+  {
+    "id": 149,
+    "name": "River Harding",
+    "company": "Sheep Farming Tech",
+    "email": "river.harding@sheepfarming.com",
+    "source": "Trade Show",
+    "score": 88,
+    "status": "Contacted"
+  },
+  {
+    "id": 150,
+    "name": "Sage McKenzie",
+    "company": "Goat Farming Solutions",
+    "email": "sage.mckenzie@goatfarming.com",
+    "source": "Website",
+    "score": 83,
+    "status": "Qualified"
+  }
+]
